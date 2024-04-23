@@ -86,6 +86,71 @@ Start the docker by executing the command `systemctl start docker` , `systemctl 
 Check the status of the docker by executing `systemctl status docker`
 
 
+This Docker command launches a Nagios monitoring container, ensuring continuous availability, with ports mapped for easy access. It mounts essential directories for configuration and custom plugins, while also syncing timezone and Postfix configurations. The container runs in detached mode, ready to monitor critical systems effectively.
+
+`docker run -dit --restart always -p 8085:80 -v /opt/nagios/etc:/opt/nagios/etc -v /opt/nagios/libexec:/opt/Custom-Nagios-Plugins -v /etc/localtime:/etc/localtime:ro -v postfix-configurations:/etc/postfix --name nagios jasonrivers/nagios:4.4.6`
+
+After installing Nagios, locate the nrpe.cfg file by executing the command `locate nrpe.cfg` and find where the file is located. 
+
+edit that file and configure the commands. `vim /usr/local/nagios/etc/nrpe.cfg`
+
+![image](https://github.com/janinda99/Assignment/assets/167833378/32386715-3a29-4303-ad98-4ad1e010c65b)
+
+Navigate to the `/opt/nagios/etc/objects/` directory and upload the attached configuration files. Make the necessary changes according to your requirements.
+
+=###############################################################################
+# CONTACTS.CFG - SAMPLE CONTACT/CONTACTGROUP DEFINITIONS
+#
+#
+# NOTES: This config file provides you with some example contact and contact
+#        group definitions that you can reference in host and service
+#        definitions.
+#
+#        You don't need to keep these definitions in a separate file from your
+#        other object definitions.  This has been done just to make things
+#        easier to understand.
+#
+###############################################################################
+
+
+
+###############################################################################
+#
+# CONTACTS
+#
+###############################################################################
+
+# Just one contact defined by default - the Nagios admin (that's you)
+# This contact definition inherits a lot of default values from the
+# 'generic-contact' template which is defined elsewhere.
+
+define contact {
+
+    contact_name            nagiosadmin             ; Short name of user
+    use                     generic-contact         ; Inherit default values from generic-contact template (defined above)
+    alias                   Nagios Admin            ; Full name of user
+    email                   someone@email.com; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+}
+
+
+
+###############################################################################
+#
+# CONTACT GROUPS
+#
+###############################################################################
+
+# We only have one contact in this simple configuration file, so there is
+# no need to create more than one contact group.
+
+define contactgroup {
+
+    contactgroup_name       admins
+    alias                   Nagios Administrators
+    members                 nagiosadmin
+}
+=
+
 
 
 
