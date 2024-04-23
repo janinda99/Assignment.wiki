@@ -56,6 +56,23 @@ Choose “Session Manager” or “Serial Console” (if available).
 Log into the server and update the server by using the command yum update
 ![image](https://github.com/janinda99/Assignment/assets/167833378/71364a06-fe43-4079-9cdd-ab3f9f104e99)
 
+Install the required packages 
+
+_yum install vim_
+_yum install lrzsz_
+_yum install wget_
+_yum install stress_
+_yum install nano_
+_yum install netstat_
+_yum install net-tools_
+_yum install openssl-devel_
+_yum install bc_
+_yum install mailutils_
+_yum install sendmail_
+_yum install python3_
+
+
+
 
 
 
