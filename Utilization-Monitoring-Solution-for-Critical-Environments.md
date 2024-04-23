@@ -1,0 +1,1 @@
+This project presents a comprehensive monitoring solution designed to track and manage critical environment and host statistics in EC2 instances. The solution offers real-time monitoring, threshold alerts, data recording, weekly summaries, error logging, and configurability without code changes.
