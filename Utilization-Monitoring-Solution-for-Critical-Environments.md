@@ -75,9 +75,15 @@ Install the required packages
 
 Install Nagios on the Main server
 
-`yum-config-manager     --add-repo     https://download.docker.com/linux/centos/docker-ce.repo`
+`yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo`
 
 `yum install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm`
+
+`yum install docker-ce docker-ce-cli`
+
+Start the docker by executing the command `systemctl start docker` , `systemctl enables docker`. 
+
+Check the status of the docker by executing `systemctl status docker`
 
 
 
