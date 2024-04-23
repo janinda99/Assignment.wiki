@@ -1,4 +1,4 @@
-Log Into the AWS Management Console using the URL https://console.aws.amazon.com/
+#Log Into the AWS Management Console using the URL https://console.aws.amazon.com/
 Sign in with your AWS account credentials.
 
 ![image](https://github.com/janinda99/Assignment/assets/167833378/d4ca9e7d-e810-4430-b079-7ccfe11a2c77)
