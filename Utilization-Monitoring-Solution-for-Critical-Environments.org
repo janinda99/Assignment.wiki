@@ -94,7 +94,7 @@ After installing Nagios, locate the nrpe.cfg file by executing the command `loca
 
 edit that file and configure the commands. `vim /usr/local/nagios/etc/nrpe.cfg`
 
-![image](https://github.com/janinda99/Assignment/assets/167833378/32386715-3a29-4303-ad98-4ad1e010c65b)
+![image](https://github.com/janinda99/Assignment/assets/167833378/c72ce960-e515-4f5a-b0ff-178b8d813c90)
 
 Navigate to the `/opt/nagios/etc/objects/` directory and upload the attached configuration files. Make the necessary changes according to your requirements.
 
