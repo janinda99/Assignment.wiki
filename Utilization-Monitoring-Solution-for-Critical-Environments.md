@@ -74,20 +74,10 @@ Install the required packages
 # Installing Monitoring Agent (Nagios)
 
 Install Nagios on the Main server
-`yum-config-manager     --add-repo     https://download.docker.com/linux/centos/docker-ce.repo
-yum install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm
-yum install docker-ce docker-ce-cli
-systemctl start docker
-systemctl status docker
-systemctl enables docker
-systemctl enable docker
-docker run -dit --restart always -p 8085:80 -v /opt/nagios/etc:/opt/nagios/etc -v /opt/nagios/libexec:/opt/Custom-Nagios-Plugins -v /etc/localtime:/etc/localtime:ro -v postfix-configurations:/etc/postfix --name nagios jasonrivers/nagios:4.4.6
-docker ps
-systemctl status firewalld
-mkdir /opt/nagios
-hostnamectl set-hostname main-server
-reboot
-`
+
+`yum-config-manager     --add-repo     https://download.docker.com/linux/centos/docker-ce.repo`
+
+`yum install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm`
 
 
 
