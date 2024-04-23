@@ -57,12 +57,11 @@ Log into the server and update the server by using the command yum update
 ![image](https://github.com/janinda99/Assignment/assets/167833378/71364a06-fe43-4079-9cdd-ab3f9f104e99)
 
 Install the required packages 
-yum install vim
-yum install lrzsz
-yum install wget
-yum install stress
-yum install nano
 
+> yum install vim
+> yum install lrzsz
+> yum install wget
+> yum install stress
 
 
 
