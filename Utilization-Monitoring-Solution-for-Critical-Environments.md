@@ -58,18 +58,11 @@ Log into the server and update the server by using the command yum update
 
 Install the required packages 
 
-_yum install vim_
-_yum install lrzsz_
-_yum install wget_
-_yum install stress_
-_yum install nano_
-_yum install netstat_
-_yum install net-tools_
-_yum install openssl-devel_
-_yum install bc_
-_yum install mailutils_
-_yum install sendmail_
-_yum install python3_
+yum install vim
+yum install lrzsz
+yum install wget
+yum install stress
+
 
 
 
